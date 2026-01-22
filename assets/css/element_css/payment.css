@@ -1,0 +1,110 @@
+
+   .payment-card {
+      border-radius: 12px;
+      padding: 20px;
+      background: #fff;
+      margin-bottom: 20px;
+      border: 1px solid #eee;
+    }
+    .order-card {
+      border-radius: 12px;
+      padding: 20px;
+      background: linear-gradient(to bottom right, #f7f6ff, #f0f9ff);
+      box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+    }
+    .btn-pay {
+      background-color: #6c4cf5;
+      border: none;
+      border-radius: 8px;
+      padding: 12px;
+      font-size: 16px;
+      font-weight: 600;
+      color: #fff;
+      width: 100%;
+    }
+    .btn-pay:hover {
+      background-color: #5838d9;
+    }
+    .step-indicator {
+      display: flex;
+      justify-content: center;
+      margin-bottom: 30px;
+    }
+    .step-indicator div {
+      margin: 0 15px;
+      font-weight: 500;
+    }
+    .step-indicator .active {
+      color: #6c4cf5;
+      font-weight: 700;
+    }
+    .cancel-link {
+      color: red;
+      font-weight: 500;
+      float: right;
+      text-decoration: none;
+    }
+    .cancel-link:hover { text-decoration: underline; }
+    .payment-option input[type="radio"] {
+      margin-right: 10px;
+    }
+    .payment-option {
+      padding: 12px;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      /* margin-bottom: 30px; */
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      cursor: pointer;
+    }
+    .payment-option.active {
+      border-color: #6c4cf5;
+      background: #f3f0ff;
+    }
+    .credit-card-fields input {
+      margin-bottom: 10px;
+    }
+    .coupon-box {
+      border: 1px dashed #6c4cf5;
+      border-radius: 8px;
+      padding: 8px 12px;
+      font-size: 14px;
+      cursor: pointer;
+      margin-bottom: 15px;
+    }
+    .order-summary p {
+      margin: 0;
+      display: flex;
+      justify-content: space-between;
+      font-size: 15px;
+    }
+    .order-summary p.total {
+      font-weight: 700;
+      font-size: 18px;
+    }
+    .cancellation {
+      font-size: 14px;
+      color: #666;
+      margin-top: 20px;
+    }
+    .cancellation a {
+      font-weight: 600;
+      color: #6c4cf5;
+      text-decoration: none;
+    }
+    .pay-form:focus{
+      box-shadow: none;
+      border-color: #ff7f4c;
+    }
+    /* .credit-card-fields input{
+        margin-bottom: 20px;
+        padding: 19px;
+      border-radius: 8px;
+    } */
+    .credit-card-fields input:hover,
+    .credit-card-fields input:focus,
+    .credit-card-fields input:valid{
+        box-shadow: none!important;
+        outline: none!important;
+    }
